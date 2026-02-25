@@ -1,0 +1,15 @@
+{
+  "name": "broken-image-checker",
+  "version": "1.0.0",
+  "description": "Script to check for broken images on web pages",
+  "main": "check-broken-images.js",
+  "scripts": {
+    "test": "node check-broken-images.js"
+  },
+  "keywords": ["puppeteer", "qa", "testing", "images"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^22.0.0"
+  }
+}
